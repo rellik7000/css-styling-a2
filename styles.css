@@ -1,0 +1,76 @@
+body{
+    font-family: "Arial", "Helvetica", "sans-serif";
+    background-color: antiquewhite;
+    margin: 0px;
+    padding: 15px;
+    
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */
+    
+    min-height: 100vh;       /* Makes the body the full height of the screen */
+    box-sizing: border-box;
+}
+img{
+    
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    border-radius: 10px;
+    border: 6px solid black;
+}
+
+img:hover{
+    color:blue;
+}
+
+.container{
+    max-width: 800px;
+    margin: 0 auto;
+
+    font-size: 1.75vw;
+    text-align: center;
+
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    border: 12px solid black;
+    box-shadow: 5px 5px 4px orange;  /*0px 0px 0px first px is for righ to left(x-axis), second px is up and down (y-axis), third number is for the spread (*/
+    box-sizing: border-box;
+}
+
+h1{
+    color:green;
+    text-shadow: 0px 0px 5px yellow, 0px -5px 5px red;
+    font-family: "Banco";
+    font-size: 50px;
+
+    margin-top: 1px;
+    margin-bottom: 1px;
+    border-bottom: 2px solid #eee;
+}
+
+h2{
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+li{
+    margin-top: 3px;
+    margin-bottom: 3px;
+    list-style-position: inside;
+    padding-right: 75px;
+}
+li::marker{
+    color: orangered;
+}
+
+a{
+    text-decoration: none;
+    color: brown;
+    transition: text-decoration 0.2s;
+}
+a:hover, a:focus{
+    color:black;
+    text-decoration: underline;
+}
